@@ -1,0 +1,2 @@
+Validating skill at: /home/ubuntu/skills-lab/publication/presentation-quality-auditor-v0.1.0/repository/skills/presentation-quality-auditor
+Skill is valid!
